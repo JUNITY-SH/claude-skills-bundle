@@ -18,7 +18,7 @@ Support the user's thinking; do not replace it.
 - Evidence: source URLs or files, fetched content, notes from digestion, outline decisions, and self-review against the requested output.
 - Output: research notes, outline, publish-ready draft, or canonical reference, matching the chosen mode.
 
-**Boundary**: single URL that only needs fetching belongs in `/read`. A single URL that needs summary or analysis can use `/read` as the fetch step, but the final answer should satisfy the user's requested summary or analysis. `/learn` is for multi-source research that produces a new structured output.
+**Boundary**: a single URL belongs in `/read`. `/learn` is for multi-source research that produces a new structured output.
 
 ## Choose Mode
 
@@ -47,6 +47,8 @@ Additional requirements on top of standard Deep Research:
 - Phase 6 self-review must confirm: "Could a reader implement/understand this from this article alone?"
 
 ## Phase 1: Collect
+
+**Intent and vocabulary check (unfamiliar domains):** before fetching 10-20 sources, restate the research question and deliverable in your own words and list 3-5 canonical domain terms with one-phrase explanations so the user can correct the scope before collection begins.
 
 Gather primary sources only: papers that introduced key ideas, official lab/product blogs, posts from builders, canonical "build it from scratch" repositories. Not summaries. Not explainers.
 
