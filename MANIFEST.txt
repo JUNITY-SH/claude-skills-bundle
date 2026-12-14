@@ -311,6 +311,7 @@ subagent-driven-development/SKILL.md
 subagent-driven-development/implementer-prompt.md
 subagent-driven-development/re-review-prompt.md
 subagent-driven-development/references/batching.md
+subagent-driven-development/references/branch-guard.md
 subagent-driven-development/references/cannot-verify.md
 subagent-driven-development/references/final-review.md
 subagent-driven-development/references/fix-loop.md
