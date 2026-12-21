@@ -5,3 +5,6 @@ tw93/Waza
 Jeffallan/claude-skills
 Nutlope/hallmark
 gsarig/skills
+coreyhaines31/marketingskills
+OthmanAdi/planning-with-files
+forrestchang/andrej-karpathy-skills
