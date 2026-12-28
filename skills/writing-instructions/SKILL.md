@@ -3,7 +3,7 @@ name: writing-instructions
 description: "Guides writing or revising a behavioral rule in the instruction files so it lands in the right scope, doesn't duplicate or contradict an existing rule, and stays lean."
 when_to_use: "Use when the user invokes /writing-instructions, or asks to add, edit, refine, or relocate a behavioral rule in their instruction files (the global CLAUDE.md, a project CLAUDE.md, or a situational topic file). Also use after a retro or a correction surfaces a lesson worth making into a standing rule. Do NOT use for writing a SKILL.md (use writing-skills instead) or for project READMEs and docs. Follow all steps in order; do not shortcut based on this description."
 argument-hint: "[the rule or lesson to capture]"
-effort: xhigh
+effort: high
 ---
 
 ## Steps
